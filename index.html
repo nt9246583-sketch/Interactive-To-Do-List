@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>My To-Do List</h1>
+            <p>Organize your day, one task at a time.</p>
+        </header>
+
+        <section class="task-input">
+            <form id="form">
+                <input
+                    type="text"
+                    id="text"
+                    placeholder="Enter your task..."
+                    autocomplete="off"
+                >
+                <button type="submit">+ Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-info">
+            <h2>My Tasks</h2>
+            <p id="count">0 tasks left</p>
+        </section>
+        <div class="statistics">
+
+    <div class="stat-card">
+        <h3 id="total-tasks">0</h3>
+        <p>Total Tasks</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="completed-tasks">0</h3>
+        <p>Completed</p>
+    </div>
+
+    <div class="stat-card">
+        <h3 id="pending-tasks">0</h3>
+        <p>Pending</p>
+    </div>
+
+</div>
+
+<div class="progress-container">
+    <div id="progress-bar"></div>
+</div>
+
+        <section class="filters">
+            <button class="filter active" data-filter="all">All</button>
+            <button class="filter" data-filter="active">Active</button>
+            <button class="filter" data-filter="done">Completed</button>
+        </section>
+
+        <ul id="list"></ul>
+
+        <button id="clear-completed">
+            Clear Completed
+        </button>
+
+        <footer>
+            <p>Stay organized. Stay productive.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
